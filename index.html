@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HudumaConnect | Find Trusted Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>HudumaConnect</h2>
+            <div>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#register">Register</a>
+                <a href="#booking">Book a Service</a>
+                <a href="#contact">Contact</a>
+                <a href="dashboard.html">Admin Dashboard</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Find Trusted Service Providers Near You</h1>
+        <p>Connect with reliable cleaners, plumbers, electricians, mechanics and other professionals across Kenya.</p>
+
+        <a href="#services" class="btn">Find a Service</a>
+    </section>
+
+    <section id="services">
+        <h2>Find Available Service Providers</h2>
+        <p>Choose a professional who can help you.</p>
+
+        <div class="search-box">
+            <input type="text" id="service-search" placeholder="Search for a service...">
+            <button id="search-button">Search</button>
+        </div>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Cleaning Services</h3>
+                <p>Provider: Mary Wanjiku</p>
+                <p>Location: Nairobi</p>
+                <p>Starting Price: KSh 1,500</p>
+                <span class="availability">Available</span>
+            </div>
+
+            <div class="service-card">
+                <h3>Plumbing</h3>
+                <p>Provider: John Kamau</p>
+                <p>Location: Kiambu</p>
+                <p>Starting Price: KSh 2,000</p>
+                <span class="availability">Available</span>
+            </div>
+
+            <div class="service-card">
+                <h3>Electrical Services</h3>
+                <p>Provider: Peter Mwangi</p>
+                <p>Location: Nairobi</p>
+                <p>Starting Price: KSh 1,000</p>
+                <span class="availability">Available</span>
+            </div>
+
+            <div class="service-card">
+                <h3>Mechanics</h3>
+                <p>Provider: David Otieno</p>
+                <p>Location: Thika</p>
+                <p>Starting Price: KSh 2,500</p>
+                <span class="availability">Available</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="how-it-works">
+        <h2>How HudumaConnect Works</h2>
+        <p>1. Search for a service.</p>
+        <p>2. Connect with a suitable provider.</p>
+        <p>3. Get the job done.</p>
+    </section>
+
+    <section id="register">
+        <h2>Register as a Service Provider</h2>
+        <p>Offer your services to customers across Kenya.</p>
+
+        <form id="provider-form">
+            <input type="text" id="provider-name" placeholder="Your full name" required>
+            <input type="tel" id="provider-phone" placeholder="Phone number (e.g. 0712345678)" required>
+
+            <select id="provider-service" required>
+                <option value="">Select your service</option>
+                <option>Cleaning Services</option>
+                <option>Plumbing</option>
+                <option>Electrical Services</option>
+                <option>Mechanics</option>
+                <option>Other Services</option>
+            </select>
+
+            <input type="text" id="provider-location" placeholder="Your location" required>
+            <input type="number" id="provider-price" placeholder="Starting price in KSh" min="0" required>
+            <textarea id="provider-description" placeholder="Describe your services" required></textarea>
+
+            <button type="submit">Register Now</button>
+            <p id="registration-message"></p>
+        </form>
+    </section>
+
+    <section id="booking">
+        <h2>Book a Service</h2>
+        <p>Tell us what service you need.</p>
+
+        <form id="booking-form">
+            <input type="text" id="customer-name" placeholder="Your full name" required>
+            <input type="tel" id="customer-phone" placeholder="Your phone number" required>
+
+            <select id="booking-service" required>
+                <option value="">Select a service</option>
+                <option>Cleaning Services</option>
+                <option>Plumbing</option>
+                <option>Electrical Services</option>
+                <option>Mechanics</option>
+                <option>Other Services</option>
+            </select>
+
+            <input type="text" id="customer-location" placeholder="Your location" required>
+            <input type="date" id="booking-date" required>
+            <textarea id="booking-description" placeholder="Describe the service you need" required></textarea>
+
+            <button type="submit">Submit Booking</button>
+            <p id="booking-message"></p>
+        </form>
+    </section>
+
+    <section id="about">
+        <h2>About HudumaConnect</h2>
+        <p>HudumaConnect is a platform designed to make finding reliable service providers easier. We help customers connect with professionals offering different services in their communities across Kenya.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Need assistance? Get in touch with us.</p>
+
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 HudumaConnect. All Rights Reserved.</p>
+        <p>Connecting People with Reliable Services Across Kenya.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

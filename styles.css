@@ -1,0 +1,231 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --green: #087f5b;
+    --dark-green: #123b32;
+    --gold: #d5a84b;
+    --light: #f4f7f6;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: white;
+}
+
+header {
+    background: var(--dark-green);
+    color: white;
+    padding: 18px 6%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    background: linear-gradient(135deg, #087f5b, #123b32);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark-green);
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+section h2 {
+    color: var(--dark-green);
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.search-box {
+    margin: 25px auto;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 550px;
+}
+
+.search-box input {
+    flex: 1;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+.search-box input {
+    width: auto;
+    margin: 0;
+}
+
+button {
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--dark-green);
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    border-top: 4px solid var(--green);
+}
+
+.service-card h3 {
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.availability {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--green);
+    font-weight: bold;
+}
+
+#how-it-works {
+    background: var(--light);
+}
+
+#how-it-works p {
+    margin: 12px;
+}
+
+form {
+    max-width: 600px;
+    margin: 25px auto 0;
+    background: var(--light);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+#registration-message,
+#booking-message {
+    margin-top: 12px;
+    color: var(--green);
+    font-weight: bold;
+}
+
+#about {
+    background: var(--light);
+}
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+}
+
+footer {
+    background: var(--dark-green);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+}
